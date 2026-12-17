@@ -1,125 +1,46 @@
-<div align="center">
+# Aybike Ceylan Demircan
 
-# Hi 👋 I'm Aybike Demircan
+Full stack software engineer in Ankara, Türkiye. I spent 3+ years building SaaS products for municipalities, schools and businesses in Norway, working across the front end and the API.
 
-### Software Developer 💻
+**Open to full stack and frontend roles, remote or hybrid.** [LinkedIn](https://www.linkedin.com/in/aybike-demircan/)
 
-I am a Software Developer focused on building modern, scalable, and user-friendly applications.
+## Now building: Readandchill
 
-</div>
+A book tracking app for building a reading habit, in Turkish and English. It is in early development and the repository is private for now. I'm happy to walk through the code in an interview.
 
----
+- **Apps:** Expo (React Native) for mobile, Next.js for web, a NestJS API and a Python service, in one pnpm and Turborepo monorepo
+- **Data:** PostgreSQL with pgvector, Drizzle migrations, Redis and Meilisearch
+- **Quality:** shared TypeScript packages, automated tests, accessibility lint rules and CI
+- **Workflow:** I build it with Claude Code, using written project rules, small pull requests and tests for the logic
 
-## 👩‍💻 About Me
+## Selected projects
 
-- 💻 Software Developer with a strong focus on modern web development
-- ⚛️ Experienced with React and TypeScript
-- 🌱 Continuously learning and exploring new technologies
-- 🎨 Interested in building clean, scalable, and user-friendly applications
-- 🚀 Enjoy working on real-world projects and turning ideas into products
+### [SentinelAI](https://github.com/aybikeceylan/sentinel-ai)
 
----
+An API that investigates production incidents with retrieval-augmented generation. It collects logs and metrics, finds the evidence most relevant to a question, and returns a structured root cause analysis.
 
-## 💻 Tech Stack
+- Layered FastAPI backend with routers, services and repositories
+- Retrieval with ChromaDB, filtered per incident, with hit rate and MRR evaluation
+- 41 automated tests that run without calling the OpenAI API
 
-### Frontend
+`Python` `FastAPI` `ChromaDB` `OpenAI` `SQLite` `pytest`
 
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-</p>
+### [DB Relations](https://github.com/aybikeceylan/db-relations)
 
-### UI & Styling
+A REST API for study groups, tasks and comments, with a relational data model and JWT authentication.
 
-<p>
-  <img src="https://img.shields.io/badge/MUI-007FFF?style=for-the-badge&logo=mui&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white" />
-  <img src="https://img.shields.io/badge/Emotion-D36AC2?style=for-the-badge&logo=emotion&logoColor=white" />
-</p>
+`TypeScript` `Express` `Prisma` `PostgreSQL`
 
-### State Management & Data
+## Tech stack
 
-<p>
-  <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white" />
-  <img src="https://img.shields.io/badge/RTK_Query-764ABC?style=for-the-badge&logo=redux&logoColor=white" />
-</p>
+| Area | Tools |
+| --- | --- |
+| Frontend | React, Next.js, TypeScript, Redux Toolkit, RTK Query, TanStack Query, Material UI |
+| Backend | Node.js, Express, REST APIs, Python, FastAPI |
+| Data | MongoDB, PostgreSQL, Redis |
+| Testing | Jest, Supertest, pytest |
+| Tools | Git, Docker, Swagger/OpenAPI, Stripe |
 
-### Tools
+## At work
 
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" />
-</p>
-
----
-
-## 🚀 Featured Projects
-
-### 📚 Ebook Reader
-
-A modern ebook reading application built with React and EPUB.js.
-
-**Features:**
-
-- 📖 EPUB reading experience
-- ✨ Text highlighting and annotations
-- 🔖 Bookmarks
-- 📝 Notes
-- 📊 Reading progress tracking
-- 💾 IndexedDB storage
-
-**Tech:** React · TypeScript · MUI · EPUB.js · IndexedDB
-
----
-
-### 🧩 Web Components Library
-
-A reusable Web Components library designed to work across different frameworks.
-
-**Features:**
-
-- 🧱 Reusable UI components
-- ⚛️ React integration
-- 📦 NPM package support
-- 🎨 Custom styling
-
-**Tech:** Web Components · TypeScript · React · Vite
-
----
-
-### 🎧 Audio & Listening Application
-
-An application focused on audio content and listening experiences.
-
-**Features:**
-
-- ▶️ Audio playback
-- ⏩ Playback speed control
-- 📊 Listening progress tracking
-- 🔄 Continue listening functionality
-
-**Tech:** React · TypeScript · MUI
-
----
-
-## 📫 Connect With Me
-
-<p>
-  <a href="https://www.linkedin.com/in/aybike-demircan/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
-
----
-
-<div align="center">
-
-⭐ Feel free to explore my repositories and connect with me!
-
-</div>
+At DAXAP I built full stack features for a business workflow platform: REST APIs, Stripe payments, background jobs with Bull and Redis, real-time updates with Server-Sent Events, and automated tests with Jest and Supertest.
